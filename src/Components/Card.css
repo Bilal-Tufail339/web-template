@@ -1,0 +1,77 @@
+/* 🔹 Cards wrapper (all cards together) */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin: 30px auto;
+  max-width: 1200px;
+  padding: 10px;
+  background: #121212; /* optional page background */
+}
+
+/* 🔹 Single card container */
+.card-container {
+  flex: 1 1 250px;
+  max-width: 300px;
+  background: linear-gradient(145deg, #1e1e1e, #2c2c2c);
+  color: #fff;
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect */
+.card-container:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.8);
+}
+
+/* 🔹 Image wrapper */
+.img-dev {
+  height: 240px;
+  overflow: hidden;
+  border-radius: 15px;
+  margin-bottom: 10px;
+}
+
+.card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 15px;
+  transition: transform 0.3s ease;
+}
+
+/* Image zoom on hover */
+.card-container:hover .card-img {
+  transform: scale(1.05);
+}
+
+/* 🔹 Card title & description */
+.card-container h3 {
+  font-size: 20px;
+  margin: 10px 0 5px;
+  color: #ffcc00; /* accent color */
+  transition: color 0.3s ease;
+}
+
+.card-container:hover h3 {
+  color: #fffa65; /* hover accent */
+}
+
+.card-container p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #ccc;
+}
+
+/* Responsive tweaks */
+@media (max-width: 500px) {
+  .card-container {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+}

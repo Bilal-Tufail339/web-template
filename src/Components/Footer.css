@@ -1,0 +1,45 @@
+/* 🔹 Footer container */
+.footer-container {
+  background-color: black;
+  color: white;
+  padding: 5px 5px;
+  text-align: center;
+  border-top: 2px solid #333;
+}
+
+/* 🔹 Footer links list */
+.footer-list {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  list-style: none;
+  padding: 0;
+  margin: 15px 0;
+}
+
+/* 🔹 Footer links */
+.footer-list li a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.footer-list li a:hover {
+  color: violet;
+}
+
+/* 🔹 Footer small text */
+.footer-container p {
+  font-size: 12px;
+  color: #aaa;
+  margin-top: 10px;
+}
+
+/* 🔹 Responsive (stack on small screens) */
+@media (max-width: 600px) {
+  .footer-list {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

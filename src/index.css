@@ -1,0 +1,20 @@
+/* body{
+  background-image: url('/hosting.jpg');
+
+background: linear-gradient(to bottom, #4861c4, #4a5397);
+
+
+background: linear-gradient(to right, #4e66ff, #d3fbfc);
+
+} */
+ /* body{
+background-color: black;
+color: white;
+ } */
+ .cards{
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+ }
